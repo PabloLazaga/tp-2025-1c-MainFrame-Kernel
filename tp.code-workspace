@@ -1,0 +1,36 @@
+{
+  "folders": [
+    {
+      "name": "kernel",
+      "path": "kernel"
+    },
+    {
+      "name": "cpu",
+      "path": "cpu"
+    },
+    {
+      "name": "memoria",
+      "path": "memoria"
+    },
+    {
+      "name": "io",
+      "path": "io"
+    },
+    {
+      "name": "utils",
+      "path": "utils"
+    },
+    {
+      "name": "tp-2025-1c-MainFrame-Kernel-1",
+      "path": "../tp-2025-1c-MainFrame-Kernel-1"
+    }
+  ],
+  "settings": {
+    "debug.onTaskErrors": "abort",
+    "files.associations": {
+      "*.h": "c"
+    },
+    "C_Cpp.autoAddFileAssociations": false,
+    "C_Cpp.errorSquiggles": "disabled"
+  }
+}
